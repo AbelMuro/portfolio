@@ -391,7 +391,12 @@
       "href": "https://code-editor-abel.netlify.app/",
       "src": "codeEditorApp",
       "projectTitle": "Code Editor App"
+    },
+    {
+      "href": "https://restaurant-ranking-app.netlify.app/",
+      "src": "restaurantRankingApp",
+      "projectTitle": "Restaurant Ranking App"
     }
-      
+
   ]
   

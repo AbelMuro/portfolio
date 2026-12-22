@@ -75,7 +75,8 @@ import checkersApp from './checkers app.png';
 import newWeatherApp from './new weather app.png';
 import bookmarkManagerApp from './Bookmark manager app.png';
 import feedbackApp from './feedback app.png';
-import codeEditorApp from './code-editor-app.png'
+import codeEditorApp from './code-editor-app.png';
+import restaurantRankingApp from './restaurant-ranking-app.png';
 
 export default {
     "dark pink mastercard": darkPinkMastercard,
@@ -156,4 +157,5 @@ export default {
     "bookmarkManagerApp": bookmarkManagerApp,
     "feedbackApp": feedbackApp,
     "codeEditorApp": codeEditorApp,
+    "restaurantRankingApp": restaurantRankingApp
 }
